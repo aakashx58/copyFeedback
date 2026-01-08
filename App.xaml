@@ -1,0 +1,10 @@
+﻿<Application x:Class="CopyFeedback.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:CopyFeedback"
+             Startup="App_OnStartup"
+             Exit="App_OnExit">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
