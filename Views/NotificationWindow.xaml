@@ -7,12 +7,13 @@
         Title="NotificationWindow" Height="50" Width="150"
         WindowStyle="None" AllowsTransparency="True" Background="Transparent"
         Topmost="True" ShowInTaskbar="False" ResizeMode="NoResize"
-        Opacity="0">
+        Opacity="0"
+        x:Name="NotifyWindow">
     
     <Window.Resources>
         <Storyboard x:Key="FadeInOut">
-            <DoubleAnimation Storyboard.TargetProperty="Opacity" From="0" To="0.9" Duration="0:0:0.2" AutoReverse="False" BeginTime="0:0:0"/>
-            <DoubleAnimation Storyboard.TargetProperty="Opacity" From="0.9" To="0" Duration="0:0:0.5" BeginTime="0:0:1.5"/>
+            <DoubleAnimation Storyboard.TargetName="NotifyWindow" Storyboard.TargetProperty="Opacity" From="0" To="0.9" Duration="0:0:0.2" AutoReverse="False" BeginTime="0:0:0"/>
+            <DoubleAnimation Storyboard.TargetName="NotifyWindow" Storyboard.TargetProperty="Opacity" From="0.9" To="0" Duration="0:0:0.5" BeginTime="0:0:1.5"/>
         </Storyboard>
     </Window.Resources>
 

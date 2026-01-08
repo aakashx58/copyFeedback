@@ -4,12 +4,12 @@
 winexe
 C#
 .cs
-D:\win_copy\CopyFeedback\obj\Debug\net9.0-windows\
+D:\CopyFeedback\obj\Debug\net9.0-windows\
 CopyFeedback
 none
 false
 TRACE;DEBUG;NET;NET9_0;NETCOREAPP
-D:\win_copy\CopyFeedback\App.xaml
+D:\CopyFeedback\App.xaml
 2-1957691061
 
 11868879739

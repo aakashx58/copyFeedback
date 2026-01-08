@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "gGmuFgJHjoA=",
+  "dgSpecHash": "timoLM90s00=",
   "success": true,
-  "projectFilePath": "D:\\win_copy\\CopyFeedback\\CopyFeedback.csproj",
+  "projectFilePath": "D:\\CopyFeedback\\CopyFeedback.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Hp\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
     "C:\\Users\\Hp\\.nuget\\packages\\hardcodet.notifyicon.wpf\\2.0.1\\hardcodet.notifyicon.wpf.2.0.1.nupkg.sha512",
